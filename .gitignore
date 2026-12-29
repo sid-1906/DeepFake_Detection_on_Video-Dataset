@@ -32,3 +32,16 @@ Thumbs.db
 .venv/
 data/
 checkpoints/
+.venv/
+venv/
+__pycache__/
+.env
+
+*.pt
+*.pth
+*.ckpt
+experiments/**/faces/
+.venv/
+venv/
+__pycache__/
+.env

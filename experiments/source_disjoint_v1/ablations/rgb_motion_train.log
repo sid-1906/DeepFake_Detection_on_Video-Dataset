@@ -1,0 +1,972 @@
+/home/student1/sid/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:182: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:109.)
+  return torch._C._cuda_getDeviceCount() > 0
+======================================================================
+MULTIMODAL DEEPFAKE TRAINING
+======================================================================
+Device: cpu
+
+Training videos: 3598
+Validation videos: 1198
+Training records skipped: 2
+Validation records skipped: 2
+
+Training class distribution
+----------------------------------------------------------------------
+Real videos: 600
+Fake videos: 2998
+
+Balanced sampler
+----------------------------------------------------------------------
+REAL sampling weight: 0.001667
+FAKE sampling weight: 0.000334
+
+Creating multimodal model...
+RGB backbone: ImageNet pretrained
+Active modalities: ('rgb', 'motion')
+Checkpoint directory: /home/student1/sid/experiments/source_disjoint_v1/ablations/rgb_motion/checkpoints
+
+Epoch 1/15
+======================================================================
+
+Training
+----------------------------------------------------------------------
+Step 00050 | Loss 0.7833
+Step 00100 | Loss 0.5439
+Step 00150 | Loss 0.8275
+Step 00200 | Loss 0.7228
+Step 00250 | Loss 0.7242
+Step 00300 | Loss 0.7277
+Step 00350 | Loss 0.8484
+Step 00400 | Loss 0.7105
+Step 00450 | Loss 0.4294
+Step 00500 | Loss 1.0726
+Step 00550 | Loss 0.4480
+Step 00600 | Loss 0.1539
+Step 00650 | Loss 0.5976
+Step 00700 | Loss 0.2819
+Step 00750 | Loss 0.7849
+Step 00800 | Loss 0.9530
+Step 00850 | Loss 0.0668
+Step 00900 | Loss 0.0270
+
+Train loss:     0.5901
+Train accuracy: 0.6701
+
+Validation
+----------------------------------------------------------------------
+Evaluated batches: 50
+Evaluated batches: 100
+Evaluated batches: 150
+Evaluated batches: 200
+Evaluated batches: 250
+Evaluated batches: 300
+
+Val loss:       0.3173
+Val accuracy:   0.8973
+
+REAL precision: 0.6995
+REAL recall:    0.6750
+REAL F1:        0.6870
+
+FAKE precision: 0.9353
+FAKE recall:    0.9419
+FAKE F1:        0.9386
+
+Macro F1:       0.8128
+
+Confusion matrix
+----------------------------------------------------------------------
+                 Predicted
+                 REAL    FAKE
+Actual REAL        135      65
+Actual FAKE         58     940
+
+*** NEW BEST CHECKPOINT ***
+Best epoch: 1
+Best validation Macro F1: 0.8128
+Saved: /home/student1/sid/experiments/source_disjoint_v1/ablations/rgb_motion/checkpoints/multimodal_best.pt
+
+Learning rate: 0.00001979
+
+Epoch 2/15
+======================================================================
+
+Training
+----------------------------------------------------------------------
+Step 00050 | Loss 0.0217
+Step 00100 | Loss 0.7610
+Step 00150 | Loss 0.0178
+Step 00200 | Loss 0.6116
+Step 00250 | Loss 1.0258
+Step 00300 | Loss 0.0094
+Step 00350 | Loss 0.8898
+Step 00400 | Loss 0.0073
+Step 00450 | Loss 0.0032
+Step 00500 | Loss 0.8535
+Step 00550 | Loss 0.3861
+Step 00600 | Loss 0.6944
+Step 00650 | Loss 0.0940
+Step 00700 | Loss 0.2247
+Step 00750 | Loss 0.3772
+Step 00800 | Loss 0.6928
+Step 00850 | Loss 0.0076
+Step 00900 | Loss 0.0019
+
+Train loss:     0.3871
+Train accuracy: 0.8866
+
+Validation
+----------------------------------------------------------------------
+Evaluated batches: 50
+Evaluated batches: 100
+Evaluated batches: 150
+Evaluated batches: 200
+Evaluated batches: 250
+Evaluated batches: 300
+
+Val loss:       0.4202
+Val accuracy:   0.8881
+
+REAL precision: 0.6179
+REAL recall:    0.8650
+REAL F1:        0.7208
+
+FAKE precision: 0.9706
+FAKE recall:    0.8928
+FAKE F1:        0.9301
+
+Macro F1:       0.8254
+
+Confusion matrix
+----------------------------------------------------------------------
+                 Predicted
+                 REAL    FAKE
+Actual REAL        173      27
+Actual FAKE        107     891
+
+*** NEW BEST CHECKPOINT ***
+Best epoch: 2
+Best validation Macro F1: 0.8254
+Saved: /home/student1/sid/experiments/source_disjoint_v1/ablations/rgb_motion/checkpoints/multimodal_best.pt
+
+Learning rate: 0.00001918
+
+Epoch 3/15
+======================================================================
+
+Training
+----------------------------------------------------------------------
+Step 00050 | Loss 0.0101
+Step 00100 | Loss 0.0081
+Step 00150 | Loss 0.0191
+Step 00200 | Loss 0.0921
+Step 00250 | Loss 0.0024
+Step 00300 | Loss 1.4069
+Step 00350 | Loss 0.0063
+Step 00400 | Loss 0.0841
+Step 00450 | Loss 0.0044
+Step 00500 | Loss 0.0054
+Step 00550 | Loss 0.0062
+Step 00600 | Loss 1.5918
+Step 00650 | Loss 0.0056
+Step 00700 | Loss 0.0030
+Step 00750 | Loss 0.0564
+Step 00800 | Loss 0.0286
+Step 00850 | Loss 0.0051
+Step 00900 | Loss 0.0083
+
+Train loss:     0.1887
+Train accuracy: 0.9553
+
+Validation
+----------------------------------------------------------------------
+Evaluated batches: 50
+Evaluated batches: 100
+Evaluated batches: 150
+Evaluated batches: 200
+Evaluated batches: 250
+Evaluated batches: 300
+
+Val loss:       0.3937
+Val accuracy:   0.9124
+
+REAL precision: 0.6703
+REAL recall:    0.9350
+REAL F1:        0.7808
+
+FAKE precision: 0.9859
+FAKE recall:    0.9078
+FAKE F1:        0.9452
+
+Macro F1:       0.8630
+
+Confusion matrix
+----------------------------------------------------------------------
+                 Predicted
+                 REAL    FAKE
+Actual REAL        187      13
+Actual FAKE         92     906
+
+*** NEW BEST CHECKPOINT ***
+Best epoch: 3
+Best validation Macro F1: 0.8630
+Saved: /home/student1/sid/experiments/source_disjoint_v1/ablations/rgb_motion/checkpoints/multimodal_best.pt
+
+Learning rate: 0.00001819
+
+Epoch 4/15
+======================================================================
+
+Training
+----------------------------------------------------------------------
+Step 00050 | Loss 0.0037
+Step 00100 | Loss 0.0066
+Step 00150 | Loss 0.0013
+Step 00200 | Loss 0.0095
+Step 00250 | Loss 0.0029
+Step 00300 | Loss 0.0033
+Step 00350 | Loss 0.0024
+Step 00400 | Loss 0.0028
+Step 00450 | Loss 0.0031
+Step 00500 | Loss 0.0036
+Step 00550 | Loss 0.0025
+Step 00600 | Loss 0.0010
+Step 00650 | Loss 0.0019
+Step 00700 | Loss 0.0032
+Step 00750 | Loss 0.0033
+Step 00800 | Loss 0.1042
+Step 00850 | Loss 0.0045
+Step 00900 | Loss 0.0005
+
+Train loss:     0.1307
+Train accuracy: 0.9722
+
+Validation
+----------------------------------------------------------------------
+Evaluated batches: 50
+Evaluated batches: 100
+Evaluated batches: 150
+Evaluated batches: 200
+Evaluated batches: 250
+Evaluated batches: 300
+
+Val loss:       0.3792
+Val accuracy:   0.9240
+
+REAL precision: 0.7072
+REAL recall:    0.9300
+REAL F1:        0.8035
+
+FAKE precision: 0.9850
+FAKE recall:    0.9228
+FAKE F1:        0.9529
+
+Macro F1:       0.8782
+
+Confusion matrix
+----------------------------------------------------------------------
+                 Predicted
+                 REAL    FAKE
+Actual REAL        186      14
+Actual FAKE         77     921
+
+*** NEW BEST CHECKPOINT ***
+Best epoch: 4
+Best validation Macro F1: 0.8782
+Saved: /home/student1/sid/experiments/source_disjoint_v1/ablations/rgb_motion/checkpoints/multimodal_best.pt
+
+Learning rate: 0.00001686
+
+Epoch 5/15
+======================================================================
+
+Training
+----------------------------------------------------------------------
+Step 00050 | Loss 0.0017
+Step 00100 | Loss 0.0015
+Step 00150 | Loss 0.0027
+Step 00200 | Loss 0.0024
+Step 00250 | Loss 0.0016
+Step 00300 | Loss 0.0027
+Step 00350 | Loss 0.0020
+Step 00400 | Loss 0.0010
+Step 00450 | Loss 0.0025
+Step 00500 | Loss 0.0018
+Step 00550 | Loss 0.0017
+Step 00600 | Loss 0.0042
+Step 00650 | Loss 0.0046
+Step 00700 | Loss 0.0028
+Step 00750 | Loss 0.0033
+Step 00800 | Loss 0.0017
+Step 00850 | Loss 0.0017
+Step 00900 | Loss 0.0219
+
+Train loss:     0.1005
+Train accuracy: 0.9789
+
+Validation
+----------------------------------------------------------------------
+Evaluated batches: 50
+Evaluated batches: 100
+Evaluated batches: 150
+Evaluated batches: 200
+Evaluated batches: 250
+Evaluated batches: 300
+
+Val loss:       0.3283
+Val accuracy:   0.9432
+
+REAL precision: 0.9074
+REAL recall:    0.7350
+REAL F1:        0.8122
+
+FAKE precision: 0.9488
+FAKE recall:    0.9850
+FAKE F1:        0.9666
+
+Macro F1:       0.8894
+
+Confusion matrix
+----------------------------------------------------------------------
+                 Predicted
+                 REAL    FAKE
+Actual REAL        147      53
+Actual FAKE         15     983
+
+*** NEW BEST CHECKPOINT ***
+Best epoch: 5
+Best validation Macro F1: 0.8894
+Saved: /home/student1/sid/experiments/source_disjoint_v1/ablations/rgb_motion/checkpoints/multimodal_best.pt
+
+Learning rate: 0.00001525
+
+Epoch 6/15
+======================================================================
+
+Training
+----------------------------------------------------------------------
+Step 00050 | Loss 0.0009
+Step 00100 | Loss 0.0007
+Step 00150 | Loss 0.0087
+Step 00200 | Loss 0.0027
+Step 00250 | Loss 0.0027
+Step 00300 | Loss 0.5020
+Step 00350 | Loss 0.0022
+Step 00400 | Loss 0.0008
+Step 00450 | Loss 0.0030
+Step 00500 | Loss 0.0042
+Step 00550 | Loss 0.0017
+Step 00600 | Loss 0.0009
+Step 00650 | Loss 0.0008
+Step 00700 | Loss 0.0008
+Step 00750 | Loss 0.0007
+Step 00800 | Loss 0.0022
+Step 00850 | Loss 0.0010
+Step 00900 | Loss 0.0004
+
+Train loss:     0.0677
+Train accuracy: 0.9861
+
+Validation
+----------------------------------------------------------------------
+Evaluated batches: 50
+Evaluated batches: 100
+Evaluated batches: 150
+Evaluated batches: 200
+Evaluated batches: 250
+Evaluated batches: 300
+
+Val loss:       0.3710
+Val accuracy:   0.9357
+
+REAL precision: 0.7510
+REAL recall:    0.9200
+REAL F1:        0.8270
+
+FAKE precision: 0.9832
+FAKE recall:    0.9389
+FAKE F1:        0.9605
+
+Macro F1:       0.8937
+
+Confusion matrix
+----------------------------------------------------------------------
+                 Predicted
+                 REAL    FAKE
+Actual REAL        184      16
+Actual FAKE         61     937
+
+*** NEW BEST CHECKPOINT ***
+Best epoch: 6
+Best validation Macro F1: 0.8937
+Saved: /home/student1/sid/experiments/source_disjoint_v1/ablations/rgb_motion/checkpoints/multimodal_best.pt
+
+Learning rate: 0.00001344
+
+Epoch 7/15
+======================================================================
+
+Training
+----------------------------------------------------------------------
+Step 00050 | Loss 0.0011
+Step 00100 | Loss 0.0025
+Step 00150 | Loss 1.4051
+Step 00200 | Loss 0.0063
+Step 00250 | Loss 0.0025
+Step 00300 | Loss 0.0018
+Step 00350 | Loss 0.0014
+Step 00400 | Loss 0.0014
+Step 00450 | Loss 0.0024
+Step 00500 | Loss 0.0020
+Step 00550 | Loss 0.0026
+Step 00600 | Loss 0.0024
+Step 00650 | Loss 0.0014
+Step 00700 | Loss 0.0015
+Step 00750 | Loss 0.0015
+Step 00800 | Loss 0.0011
+Step 00850 | Loss 0.0018
+Step 00900 | Loss 0.0011
+
+Train loss:     0.0498
+Train accuracy: 0.9897
+
+Validation
+----------------------------------------------------------------------
+Evaluated batches: 50
+Evaluated batches: 100
+Evaluated batches: 150
+Evaluated batches: 200
+Evaluated batches: 250
+Evaluated batches: 300
+
+Val loss:       0.3912
+Val accuracy:   0.9332
+
+REAL precision: 0.7521
+REAL recall:    0.8950
+REAL F1:        0.8174
+
+FAKE precision: 0.9781
+FAKE recall:    0.9409
+FAKE F1:        0.9591
+
+Macro F1:       0.8882
+
+Confusion matrix
+----------------------------------------------------------------------
+                 Predicted
+                 REAL    FAKE
+Actual REAL        179      21
+Actual FAKE         59     939
+
+Learning rate: 0.00001149
+
+Epoch 8/15
+======================================================================
+
+Training
+----------------------------------------------------------------------
+Step 00050 | Loss 0.0024
+Step 00100 | Loss 0.0011
+Step 00150 | Loss 0.0013
+Step 00200 | Loss 0.0041
+Step 00250 | Loss 0.0005
+Step 00300 | Loss 0.0005
+Step 00350 | Loss 0.0012
+Step 00400 | Loss 0.0024
+Step 00450 | Loss 0.0011
+Step 00500 | Loss 0.0014
+Step 00550 | Loss 0.0015
+Step 00600 | Loss 0.0007
+Step 00650 | Loss 0.0008
+Step 00700 | Loss 0.0003
+Step 00750 | Loss 0.0009
+Step 00800 | Loss 0.0007
+Step 00850 | Loss 0.0009
+Step 00900 | Loss 0.0002
+
+Train loss:     0.0396
+Train accuracy: 0.9914
+
+Validation
+----------------------------------------------------------------------
+Evaluated batches: 50
+Evaluated batches: 100
+Evaluated batches: 150
+Evaluated batches: 200
+Evaluated batches: 250
+Evaluated batches: 300
+
+Val loss:       0.2971
+Val accuracy:   0.9566
+
+REAL precision: 0.8458
+REAL recall:    0.9050
+REAL F1:        0.8744
+
+FAKE precision: 0.9807
+FAKE recall:    0.9669
+FAKE F1:        0.9738
+
+Macro F1:       0.9241
+
+Confusion matrix
+----------------------------------------------------------------------
+                 Predicted
+                 REAL    FAKE
+Actual REAL        181      19
+Actual FAKE         33     965
+
+*** NEW BEST CHECKPOINT ***
+Best epoch: 8
+Best validation Macro F1: 0.9241
+Saved: /home/student1/sid/experiments/source_disjoint_v1/ablations/rgb_motion/checkpoints/multimodal_best.pt
+
+Learning rate: 0.00000951
+
+Epoch 9/15
+======================================================================
+
+Training
+----------------------------------------------------------------------
+Step 00050 | Loss 0.0012
+Step 00100 | Loss 0.0012
+Step 00150 | Loss 0.0018
+Step 00200 | Loss 0.0006
+Step 00250 | Loss 0.0003
+Step 00300 | Loss 0.0004
+Step 00350 | Loss 0.0010
+Step 00400 | Loss 0.0018
+Step 00450 | Loss 0.0016
+Step 00500 | Loss 0.0011
+Step 00550 | Loss 0.0005
+Step 00600 | Loss 0.0008
+Step 00650 | Loss 0.0018
+Step 00700 | Loss 0.0012
+Step 00750 | Loss 0.0029
+Step 00800 | Loss 0.0004
+Step 00850 | Loss 0.0005
+Step 00900 | Loss 0.0012
+
+Train loss:     0.0361
+Train accuracy: 0.9939
+
+Validation
+----------------------------------------------------------------------
+Evaluated batches: 50
+Evaluated batches: 100
+Evaluated batches: 150
+Evaluated batches: 200
+Evaluated batches: 250
+Evaluated batches: 300
+
+Val loss:       0.2852
+Val accuracy:   0.9574
+
+REAL precision: 0.8860
+REAL recall:    0.8550
+REAL F1:        0.8702
+
+FAKE precision: 0.9711
+FAKE recall:    0.9780
+FAKE F1:        0.9745
+
+Macro F1:       0.9224
+
+Confusion matrix
+----------------------------------------------------------------------
+                 Predicted
+                 REAL    FAKE
+Actual REAL        171      29
+Actual FAKE         22     976
+
+Learning rate: 0.00000756
+
+Epoch 10/15
+======================================================================
+
+Training
+----------------------------------------------------------------------
+Step 00050 | Loss 0.0013
+Step 00100 | Loss 0.0010
+Step 00150 | Loss 0.0009
+Step 00200 | Loss 0.0010
+Step 00250 | Loss 0.0007
+Step 00300 | Loss 0.0011
+Step 00350 | Loss 0.0015
+Step 00400 | Loss 0.0008
+Step 00450 | Loss 0.0007
+Step 00500 | Loss 0.0006
+Step 00550 | Loss 0.0009
+Step 00600 | Loss 0.0009
+Step 00650 | Loss 0.0011
+Step 00700 | Loss 0.0009
+Step 00750 | Loss 0.0010
+Step 00800 | Loss 0.0009
+Step 00850 | Loss 0.0005
+Step 00900 | Loss 0.0105
+
+Train loss:     0.0174
+Train accuracy: 0.9969
+
+Validation
+----------------------------------------------------------------------
+Evaluated batches: 50
+Evaluated batches: 100
+Evaluated batches: 150
+Evaluated batches: 200
+Evaluated batches: 250
+Evaluated batches: 300
+
+Val loss:       0.3644
+Val accuracy:   0.9482
+
+REAL precision: 0.9059
+REAL recall:    0.7700
+REAL F1:        0.8324
+
+FAKE precision: 0.9553
+FAKE recall:    0.9840
+FAKE F1:        0.9694
+
+Macro F1:       0.9009
+
+Confusion matrix
+----------------------------------------------------------------------
+                 Predicted
+                 REAL    FAKE
+Actual REAL        154      46
+Actual FAKE         16     982
+
+Learning rate: 0.00000575
+
+Epoch 11/15
+======================================================================
+
+Training
+----------------------------------------------------------------------
+Step 00050 | Loss 0.0008
+Step 00100 | Loss 0.0004
+Step 00150 | Loss 0.0011
+Step 00200 | Loss 0.0015
+Step 00250 | Loss 0.0004
+Step 00300 | Loss 0.0007
+Step 00350 | Loss 0.0008
+Step 00400 | Loss 0.0007
+Step 00450 | Loss 0.0024
+Step 00500 | Loss 0.0005
+Step 00550 | Loss 0.0006
+Step 00600 | Loss 0.0016
+Step 00650 | Loss 0.0009
+Step 00700 | Loss 0.0005
+Step 00750 | Loss 0.0018
+Step 00800 | Loss 0.0006
+Step 00850 | Loss 0.0010
+Step 00900 | Loss 0.0006
+
+Train loss:     0.0145
+Train accuracy: 0.9972
+
+Validation
+----------------------------------------------------------------------
+Evaluated batches: 50
+Evaluated batches: 100
+Evaluated batches: 150
+Evaluated batches: 200
+Evaluated batches: 250
+Evaluated batches: 300
+
+Val loss:       0.3820
+Val accuracy:   0.9499
+
+REAL precision: 0.9545
+REAL recall:    0.7350
+REAL F1:        0.8305
+
+FAKE precision: 0.9492
+FAKE recall:    0.9930
+FAKE F1:        0.9706
+
+Macro F1:       0.9006
+
+Confusion matrix
+----------------------------------------------------------------------
+                 Predicted
+                 REAL    FAKE
+Actual REAL        147      53
+Actual FAKE          7     991
+
+Learning rate: 0.00000414
+
+Epoch 12/15
+======================================================================
+
+Training
+----------------------------------------------------------------------
+Step 00050 | Loss 0.0011
+Step 00100 | Loss 0.0002
+Step 00150 | Loss 0.0005
+Step 00200 | Loss 0.0005
+Step 00250 | Loss 0.0004
+Step 00300 | Loss 0.0003
+Step 00350 | Loss 0.0006
+Step 00400 | Loss 0.0005
+Step 00450 | Loss 0.0008
+Step 00500 | Loss 0.0005
+Step 00550 | Loss 0.0007
+Step 00600 | Loss 0.0005
+Step 00650 | Loss 0.0008
+Step 00700 | Loss 0.0004
+Step 00750 | Loss 0.0017
+Step 00800 | Loss 0.0005
+Step 00850 | Loss 0.0006
+Step 00900 | Loss 0.0006
+
+Train loss:     0.0078
+Train accuracy: 0.9978
+
+Validation
+----------------------------------------------------------------------
+Evaluated batches: 50
+Evaluated batches: 100
+Evaluated batches: 150
+Evaluated batches: 200
+Evaluated batches: 250
+Evaluated batches: 300
+
+Val loss:       0.2749
+Val accuracy:   0.9599
+
+REAL precision: 0.8689
+REAL recall:    0.8950
+REAL F1:        0.8818
+
+FAKE precision: 0.9788
+FAKE recall:    0.9729
+FAKE F1:        0.9759
+
+Macro F1:       0.9288
+
+Confusion matrix
+----------------------------------------------------------------------
+                 Predicted
+                 REAL    FAKE
+Actual REAL        179      21
+Actual FAKE         27     971
+
+*** NEW BEST CHECKPOINT ***
+Best epoch: 12
+Best validation Macro F1: 0.9288
+Saved: /home/student1/sid/experiments/source_disjoint_v1/ablations/rgb_motion/checkpoints/multimodal_best.pt
+
+Learning rate: 0.00000281
+
+Epoch 13/15
+======================================================================
+
+Training
+----------------------------------------------------------------------
+Step 00050 | Loss 0.0003
+Step 00100 | Loss 0.0007
+Step 00150 | Loss 0.0008
+Step 00200 | Loss 0.0004
+Step 00250 | Loss 0.0005
+Step 00300 | Loss 0.0006
+Step 00350 | Loss 0.0003
+Step 00400 | Loss 0.0008
+Step 00450 | Loss 0.0004
+Step 00500 | Loss 0.0001
+Step 00550 | Loss 0.0002
+Step 00600 | Loss 0.0006
+Step 00650 | Loss 0.0006
+Step 00700 | Loss 0.0008
+Step 00750 | Loss 0.0007
+Step 00800 | Loss 0.0006
+Step 00850 | Loss 0.0002
+Step 00900 | Loss 0.0004
+
+Train loss:     0.0059
+Train accuracy: 0.9992
+
+Validation
+----------------------------------------------------------------------
+Evaluated batches: 50
+Evaluated batches: 100
+Evaluated batches: 150
+Evaluated batches: 200
+Evaluated batches: 250
+Evaluated batches: 300
+
+Val loss:       0.3320
+Val accuracy:   0.9549
+
+REAL precision: 0.9451
+REAL recall:    0.7750
+REAL F1:        0.8516
+
+FAKE precision: 0.9565
+FAKE recall:    0.9910
+FAKE F1:        0.9734
+
+Macro F1:       0.9125
+
+Confusion matrix
+----------------------------------------------------------------------
+                 Predicted
+                 REAL    FAKE
+Actual REAL        155      45
+Actual FAKE          9     989
+
+Learning rate: 0.00000182
+
+Epoch 14/15
+======================================================================
+
+Training
+----------------------------------------------------------------------
+Step 00050 | Loss 0.0009
+Step 00100 | Loss 0.0003
+Step 00150 | Loss 0.0005
+Step 00200 | Loss 0.0002
+Step 00250 | Loss 0.0003
+Step 00300 | Loss 0.0003
+Step 00350 | Loss 0.0002
+Step 00400 | Loss 0.0005
+Step 00450 | Loss 0.0002
+Step 00500 | Loss 0.0009
+Step 00550 | Loss 0.0002
+Step 00600 | Loss 0.0002
+Step 00650 | Loss 0.0002
+Step 00700 | Loss 0.0004
+Step 00750 | Loss 0.0008
+Step 00800 | Loss 0.0004
+Step 00850 | Loss 0.0006
+Step 00900 | Loss 0.0002
+
+Train loss:     0.0012
+Train accuracy: 0.9994
+
+Validation
+----------------------------------------------------------------------
+Evaluated batches: 50
+Evaluated batches: 100
+Evaluated batches: 150
+Evaluated batches: 200
+Evaluated batches: 250
+Evaluated batches: 300
+
+Val loss:       0.2702
+Val accuracy:   0.9616
+
+REAL precision: 0.9010
+REAL recall:    0.8650
+REAL F1:        0.8827
+
+FAKE precision: 0.9732
+FAKE recall:    0.9810
+FAKE F1:        0.9770
+
+Macro F1:       0.9298
+
+Confusion matrix
+----------------------------------------------------------------------
+                 Predicted
+                 REAL    FAKE
+Actual REAL        173      27
+Actual FAKE         19     979
+
+*** NEW BEST CHECKPOINT ***
+Best epoch: 14
+Best validation Macro F1: 0.9298
+Saved: /home/student1/sid/experiments/source_disjoint_v1/ablations/rgb_motion/checkpoints/multimodal_best.pt
+
+Learning rate: 0.00000121
+
+Epoch 15/15
+======================================================================
+
+Training
+----------------------------------------------------------------------
+Step 00050 | Loss 0.0005
+Step 00100 | Loss 0.0002
+Step 00150 | Loss 0.0005
+Step 00200 | Loss 0.0003
+Step 00250 | Loss 0.0004
+Step 00300 | Loss 0.0007
+Step 00350 | Loss 0.0003
+Step 00400 | Loss 0.0017
+Step 00450 | Loss 0.0005
+Step 00500 | Loss 0.0004
+Step 00550 | Loss 0.0002
+Step 00600 | Loss 0.0005
+Step 00650 | Loss 0.0006
+Step 00700 | Loss 0.0005
+Step 00750 | Loss 0.0005
+Step 00800 | Loss 0.0007
+Step 00850 | Loss 0.0002
+Step 00900 | Loss 0.0011
+
+Train loss:     0.0005
+Train accuracy: 1.0000
+
+Validation
+----------------------------------------------------------------------
+Evaluated batches: 50
+Evaluated batches: 100
+Evaluated batches: 150
+Evaluated batches: 200
+Evaluated batches: 250
+Evaluated batches: 300
+
+Val loss:       0.2761
+Val accuracy:   0.9616
+
+REAL precision: 0.9096
+REAL recall:    0.8550
+REAL F1:        0.8814
+
+FAKE precision: 0.9713
+FAKE recall:    0.9830
+FAKE F1:        0.9771
+
+Macro F1:       0.9293
+
+Confusion matrix
+----------------------------------------------------------------------
+                 Predicted
+                 REAL    FAKE
+Actual REAL        171      29
+Actual FAKE         17     981
+
+Learning rate: 0.00000100
+
+======================================================================
+TRAINING COMPLETE
+======================================================================
+Best epoch:        14
+Best validation F1: 0.9298
+
+Best checkpoint:
+/home/student1/sid/experiments/source_disjoint_v1/ablations/rgb_motion/checkpoints/multimodal_best.pt
+
+Final checkpoint:
+/home/student1/sid/experiments/source_disjoint_v1/ablations/rgb_motion/checkpoints/multimodal_final.pt
+
+======================================================================
+EPOCH SUMMARY
+======================================================================
+Epoch 01 | Train Loss 0.5901 | Train Acc 0.6701 | Val Loss 0.3173 | Val Acc 0.8973 | REAL F1 0.6870 | FAKE F1 0.9386 | Macro F1 0.8128
+Epoch 02 | Train Loss 0.3871 | Train Acc 0.8866 | Val Loss 0.4202 | Val Acc 0.8881 | REAL F1 0.7208 | FAKE F1 0.9301 | Macro F1 0.8254
+Epoch 03 | Train Loss 0.1887 | Train Acc 0.9553 | Val Loss 0.3937 | Val Acc 0.9124 | REAL F1 0.7808 | FAKE F1 0.9452 | Macro F1 0.8630
+Epoch 04 | Train Loss 0.1307 | Train Acc 0.9722 | Val Loss 0.3792 | Val Acc 0.9240 | REAL F1 0.8035 | FAKE F1 0.9529 | Macro F1 0.8782
+Epoch 05 | Train Loss 0.1005 | Train Acc 0.9789 | Val Loss 0.3283 | Val Acc 0.9432 | REAL F1 0.8122 | FAKE F1 0.9666 | Macro F1 0.8894
+Epoch 06 | Train Loss 0.0677 | Train Acc 0.9861 | Val Loss 0.3710 | Val Acc 0.9357 | REAL F1 0.8270 | FAKE F1 0.9605 | Macro F1 0.8937
+Epoch 07 | Train Loss 0.0498 | Train Acc 0.9897 | Val Loss 0.3912 | Val Acc 0.9332 | REAL F1 0.8174 | FAKE F1 0.9591 | Macro F1 0.8882
+Epoch 08 | Train Loss 0.0396 | Train Acc 0.9914 | Val Loss 0.2971 | Val Acc 0.9566 | REAL F1 0.8744 | FAKE F1 0.9738 | Macro F1 0.9241
+Epoch 09 | Train Loss 0.0361 | Train Acc 0.9939 | Val Loss 0.2852 | Val Acc 0.9574 | REAL F1 0.8702 | FAKE F1 0.9745 | Macro F1 0.9224
+Epoch 10 | Train Loss 0.0174 | Train Acc 0.9969 | Val Loss 0.3644 | Val Acc 0.9482 | REAL F1 0.8324 | FAKE F1 0.9694 | Macro F1 0.9009
+Epoch 11 | Train Loss 0.0145 | Train Acc 0.9972 | Val Loss 0.3820 | Val Acc 0.9499 | REAL F1 0.8305 | FAKE F1 0.9706 | Macro F1 0.9006
+Epoch 12 | Train Loss 0.0078 | Train Acc 0.9978 | Val Loss 0.2749 | Val Acc 0.9599 | REAL F1 0.8818 | FAKE F1 0.9759 | Macro F1 0.9288
+Epoch 13 | Train Loss 0.0059 | Train Acc 0.9992 | Val Loss 0.3320 | Val Acc 0.9549 | REAL F1 0.8516 | FAKE F1 0.9734 | Macro F1 0.9125
+Epoch 14 | Train Loss 0.0012 | Train Acc 0.9994 | Val Loss 0.2702 | Val Acc 0.9616 | REAL F1 0.8827 | FAKE F1 0.9770 | Macro F1 0.9298
+Epoch 15 | Train Loss 0.0005 | Train Acc 1.0000 | Val Loss 0.2761 | Val Acc 0.9616 | REAL F1 0.8814 | FAKE F1 0.9771 | Macro F1 0.9293

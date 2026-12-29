@@ -1,0 +1,33 @@
+RGB: rows=1198, paths=1198, groups=100, labels={1: 998, 0: 200}
+RGB+frequency: rows=1198, paths=1198, groups=100, labels={1: 998, 0: 200}
+RGB+motion: rows=1198, paths=1198, groups=100, labels={1: 998, 0: 200}
+Full multimodal: rows=1198, paths=1198, groups=100, labels={1: 998, 0: 200}
+
+ALIGNMENT VERIFIED
+All models have identical video paths, labels and source groups.
+
+POINT ESTIMATES
+RGB: accuracy=0.950751, macro-F1=0.914024, errors=59
+RGB+frequency: accuracy=0.946578, macro-F1=0.905838, errors=64
+RGB+motion: accuracy=0.954090, macro-F1=0.918287, errors=55
+Full multimodal: accuracy=0.948247, macro-F1=0.910165, errors=62
+Bootstrap replicates: 2000/10000
+Bootstrap replicates: 4000/10000
+Bootstrap replicates: 6000/10000
+Bootstrap replicates: 8000/10000
+Bootstrap replicates: 10000/10000
+
+MODEL GROUP-BOOTSTRAP 95% CIs
+     comparison  point_macro_f1  ci95_low  ci95_high bootstrap_unit  bootstrap_replicates
+            RGB        0.914024  0.891997   0.935286   source_group                 10000
+  RGB+frequency        0.905838  0.886552   0.924394   source_group                 10000
+     RGB+motion        0.918287  0.898337   0.937368   source_group                 10000
+Full multimodal        0.910165  0.889478   0.929944   source_group                 10000
+
+PAIRED GROUP-BOOTSTRAP DIFFERENCES
+                      comparison  observed_macro_f1_difference  ci95_low  ci95_high  bootstrap_probability_difference_le_zero  bootstrap_probability_difference_ge_zero  bootstrap_replicates bootstrap_unit
+            RGB+motion minus RGB                      0.004262 -0.015197   0.023507                                    0.3376                                    0.6652                 10000   source_group
+  RGB+motion minus RGB+frequency                      0.012448 -0.004453   0.028822                                    0.0727                                    0.9302                 10000   source_group
+RGB+motion minus Full multimodal                      0.008122 -0.009335   0.025927                                    0.1885                                    0.8122                 10000   source_group
+
+Saved results in: experiments/source_disjoint_v1/ablations/group_bootstrap

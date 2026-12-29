@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integrated examiner-facing reports</title>
+<style>
+body {font-family:Arial,sans-serif;max-width:1100px;margin:35px auto;padding:0 18px;line-height:1.55}
+table {border-collapse:collapse;width:100%;margin:18px 0}
+th,td {border:1px solid #ccc;padding:10px;text-align:left}
+th {background:#f1f3f5}
+.notice {background:#fff6df;border-left:4px solid #c28b18;padding:14px}
+</style>
+</head>
+<body>
+<h1>Explainable Multimodal Deepfake Forensic Decision-Support Framework</h1>
+<h2>Integrated examiner-facing case reports</h2>
+<p>Four selected test-set cases with RGB, frequency and motion explanations,
+temporal attention, modality-occlusion sensitivity and file-integrity records.</p>
+<div class="notice"><b>Research-use notice:</b> These reports support preliminary
+review only. Model outputs are not proof of manipulation, authenticity or
+legal admissibility.</div>
+<table><thead><tr><th>Sample</th><th>Case category</th><th>Manipulation method</th><th>Model outcome</th><th>Fake probability</th><th>Report</th></tr></thead><tbody><tr><td>FaceSwap — sample_0001</td><td>correct_fake</td><td>FaceSwap</td><td>Correct</td><td>0.999824</td><td><a href="correct_fake_sample_0001/report.html">Open report</a></td></tr><tr><td>Face2Face — sample_0003</td><td>correct_fake</td><td>Face2Face</td><td>Correct</td><td>0.999825</td><td><a href="correct_fake_sample_0003/report.html">Open report</a></td></tr><tr><td>NeuralTextures — sample_0000</td><td>false_negative</td><td>NeuralTextures</td><td>Incorrect</td><td>0.296444</td><td><a href="false_negative_sample_0000/report.html">Open report</a></td></tr><tr><td>FaceSwap — sample_0013</td><td>false_negative</td><td>FaceSwap</td><td>Incorrect</td><td>0.002467</td><td><a href="false_negative_sample_0013/report.html">Open report</a></td></tr></tbody></table>
+<p>All reports are generated from saved experiment outputs. The original
+checkpoint, predictions and explanation files remain unchanged.</p>
+</body>
+</html>

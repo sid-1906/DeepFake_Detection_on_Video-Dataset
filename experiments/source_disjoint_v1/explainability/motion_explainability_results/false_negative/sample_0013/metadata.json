@@ -1,0 +1,28 @@
+{
+  "category": "false_negative",
+  "video_path": "data/dataset/raw/extracted/FaceForensics++_C23/FaceSwap/213_083.mp4",
+  "method": "FaceSwap",
+  "source_group": "COMP_083",
+  "true_label": 1,
+  "predicted_label": 0,
+  "real_probability": 0.9975268244743347,
+  "fake_probability": 0.002473145490512252,
+  "real_logit": 3.001716375350952,
+  "fake_logit": -2.9980721473693848,
+  "explained_class": 0,
+  "frames_explained": 8,
+  "heatmap_method": "Video-level Grad-CAM on motion spatial encoder final GELU",
+  "target_layer": "motion_encoder.spatial.net.11",
+  "temporal_attention_weights": [
+    0.07253915816545486,
+    0.06702326983213425,
+    0.017513662576675415,
+    0.31034421920776367,
+    0.07559449970722198,
+    0.02692258171737194,
+    0.18790559470653534,
+    0.2421570122241974
+  ],
+  "temporal_attention_sum": 1.0,
+  "temporal_attention_method": "Softmax weights from the model temporal_attention module"
+}

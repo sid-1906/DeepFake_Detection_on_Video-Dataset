@@ -1,0 +1,26 @@
+/home/student1/sid/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:182: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:109.)
+  return torch._C._cuda_getDeviceCount() > 0
+Ablation: rgb_frequency
+Device: cpu
+Checkpoint: /home/student1/sid/experiments/source_disjoint_v1/ablations/rgb_frequency/checkpoints/multimodal_best.pt
+Checkpoint epoch: 13
+Checkpoint validation macro-F1: 0.9263280886241644
+Modalities: ('rgb', 'frequency')
+Usable records: 1198
+Skipped records: 2
+Evaluated batches: 50
+Evaluated batches: 100
+Evaluated batches: 150
+Evaluated batches: 200
+Evaluated batches: 250
+Evaluated batches: 300
+
+Prediction file saved: /home/student1/sid/experiments/source_disjoint_v1/ablations/rgb_frequency/test_predictions.csv
+Prediction rows: 1198
+Unique source groups: 100
+Class counts: {1: 998, 0: 200}
+Confusion matrix counts:
+Predicted    0    1
+Actual             
+0          173   27
+1           37  961

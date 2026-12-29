@@ -1,0 +1,73 @@
+/home/student1/sid/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:182: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:109.)
+  return torch._C._cuda_getDeviceCount() > 0
+======================================================================
+MULTIMODAL DEEPFAKE TEST
+======================================================================
+Device: cpu
+
+Checkpoint:
+/home/student1/sid/experiments/source_disjoint_v1/ablations/rgb_frequency/checkpoints/multimodal_best.pt
+
+Test manifest:
+/home/student1/sid/experiments/source_disjoint_v1/manifests/face_samples_test.json
+
+Test videos: 1198
+Records skipped: 2
+
+Checkpoint loaded successfully.
+Checkpoint epoch: 13
+Feature dimension: 256
+Sequence length: 8
+Image size: 224
+Pretrained RGB: True
+Best validation Macro F1: 0.9263
+
+======================================================================
+EVALUATING RGB+FREQUENCY TEST SET
+======================================================================
+Evaluated batches: 50
+Evaluated batches: 100
+Evaluated batches: 150
+Evaluated batches: 200
+Evaluated batches: 250
+Evaluated batches: 300
+
+======================================================================
+TEST RESULTS
+======================================================================
+Samples:        1198
+Correct:        1134
+Incorrect:      64
+Accuracy:       0.9466
+
+REAL CLASS
+----------------------------------------------------------------------
+Precision:      0.8238
+Recall:         0.8650
+F1:             0.8439
+
+FAKE CLASS
+----------------------------------------------------------------------
+Precision:      0.9727
+Recall:         0.9629
+F1:             0.9678
+
+Macro F1:       0.9058
+
+Confusion matrix
+----------------------------------------------------------------------
+                 Predicted
+                 REAL    FAKE
+Actual REAL        173      27
+Actual FAKE         37     961
+
+Test-set class counts
+----------------------------------------------------------------------
+Actual REAL:     200
+Actual FAKE:     998
+Predicted REAL:  210
+Predicted FAKE:  988
+
+======================================================================
+TEST COMPLETE
+======================================================================

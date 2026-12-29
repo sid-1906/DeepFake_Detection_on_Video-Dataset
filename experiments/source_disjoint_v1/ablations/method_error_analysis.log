@@ -1,0 +1,39 @@
+
+METHOD-WISE ERROR ANALYSIS
+          model         method  videos  errors  accuracy  real_videos  false_positives  fake_videos  false_negatives
+Full multimodal      Deepfakes     199       1    0.9950            0                0          199                1
+Full multimodal      Face2Face     200       5    0.9750            0                0          200                5
+Full multimodal    FaceShifter     199       5    0.9749            0                0          199                5
+Full multimodal       FaceSwap     200       5    0.9750            0                0          200                5
+Full multimodal NeuralTextures     200      24    0.8800            0                0          200               24
+Full multimodal       original     200      22    0.8900          200               22            0                0
+            RGB      Deepfakes     199       0    1.0000            0                0          199                0
+            RGB      Face2Face     200       8    0.9600            0                0          200                8
+            RGB    FaceShifter     199       2    0.9899            0                0          199                2
+            RGB       FaceSwap     200      11    0.9450            0                0          200               11
+            RGB NeuralTextures     200      16    0.9200            0                0          200               16
+            RGB       original     200      22    0.8900          200               22            0                0
+  RGB+frequency      Deepfakes     199       0    1.0000            0                0          199                0
+  RGB+frequency      Face2Face     200       7    0.9650            0                0          200                7
+  RGB+frequency    FaceShifter     199       3    0.9849            0                0          199                3
+  RGB+frequency       FaceSwap     200       8    0.9600            0                0          200                8
+  RGB+frequency NeuralTextures     200      19    0.9050            0                0          200               19
+  RGB+frequency       original     200      27    0.8650          200               27            0                0
+     RGB+motion      Deepfakes     199       0    1.0000            0                0          199                0
+     RGB+motion      Face2Face     200       7    0.9650            0                0          200                7
+     RGB+motion    FaceShifter     199       1    0.9950            0                0          199                1
+     RGB+motion       FaceSwap     200       7    0.9650            0                0          200                7
+     RGB+motion NeuralTextures     200      15    0.9250            0                0          200               15
+     RGB+motion       original     200      25    0.8750          200               25            0                0
+
+ERROR TYPE TOTALS
+     model_name  correct  false_negative  false_positive
+Full multimodal     1136              40              22
+            RGB     1139              37              22
+  RGB+frequency     1134              37              27
+     RGB+motion     1143              30              25
+
+MODEL DISAGREEMENTS
+Videos on which at least two models disagree: 72
+
+Saved files to: experiments/source_disjoint_v1/ablations/method_error_analysis

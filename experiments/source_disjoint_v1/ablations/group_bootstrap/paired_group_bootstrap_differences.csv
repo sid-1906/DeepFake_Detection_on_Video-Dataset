@@ -1,0 +1,4 @@
+comparison,observed_macro_f1_difference,ci95_low,ci95_high,bootstrap_probability_difference_le_zero,bootstrap_probability_difference_ge_zero,bootstrap_replicates,bootstrap_unit
+RGB+motion minus RGB,0.00426241704043695,-0.015197098878081503,0.02350695109696177,0.3376,0.6652,10000,source_group
+RGB+motion minus RGB+frequency,0.012448180750457949,-0.00445258560607534,0.02882226474156708,0.0727,0.9302,10000,source_group
+RGB+motion minus Full multimodal,0.008121686521763039,-0.009334611292996776,0.025926770957161963,0.1885,0.8122,10000,source_group

@@ -1,0 +1,56 @@
+{
+  "dataset": "FaceForensics++ categories; DeepFakeDetection excluded",
+  "protocol": "Connected-component sequence-disjoint split",
+  "seed": 42,
+  "ratios_target": {
+    "train": 0.6,
+    "val": 0.2,
+    "test": 0.2
+  },
+  "records": 6000,
+  "components": 500,
+  "split_records": {
+    "train": 3600,
+    "val": 1200,
+    "test": 1200
+  },
+  "method_counts": {
+    "test": {
+      "Deepfakes": 200,
+      "Face2Face": 200,
+      "FaceShifter": 200,
+      "FaceSwap": 200,
+      "NeuralTextures": 200,
+      "original": 200
+    },
+    "train": {
+      "Deepfakes": 600,
+      "Face2Face": 600,
+      "FaceShifter": 600,
+      "FaceSwap": 600,
+      "NeuralTextures": 600,
+      "original": 600
+    },
+    "val": {
+      "Deepfakes": 200,
+      "Face2Face": 200,
+      "FaceShifter": 200,
+      "FaceSwap": 200,
+      "NeuralTextures": 200,
+      "original": 200
+    }
+  },
+  "label_counts": {
+    "fake": {
+      "test": 1000,
+      "train": 3000,
+      "val": 1000
+    },
+    "real": {
+      "test": 200,
+      "train": 600,
+      "val": 200
+    }
+  },
+  "source_groups_crossing_splits": 0
+}

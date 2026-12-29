@@ -1,0 +1,5 @@
+model_name,correct,false_negative,false_positive
+Full multimodal,1136,40,22
+RGB,1139,37,22
+RGB+frequency,1134,37,27
+RGB+motion,1143,30,25

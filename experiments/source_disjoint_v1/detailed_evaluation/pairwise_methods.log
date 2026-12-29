@@ -1,0 +1,9 @@
+        method   n  real_n  fake_n  accuracy  balanced_accuracy  macro_f1  real_recall  fake_precision  fake_recall  roc_auc  average_precision  brier_score  macro_f1_ci95_low  macro_f1_ci95_high
+     Deepfakes 399     200     199    0.9424             0.9425    0.9422       0.8900          0.9000       0.9950   0.9920             0.9861       0.0543             0.9193              0.9648
+     Face2Face 400     200     200    0.9325             0.9325    0.9324       0.8900          0.8986       0.9750   0.9838             0.9761       0.0641             0.9073              0.9550
+   FaceShifter 399     200     199    0.9323             0.9324    0.9322       0.8900          0.8981       0.9749   0.9875             0.9802       0.0642             0.9073              0.9549
+      FaceSwap 400     200     200    0.9325             0.9325    0.9324       0.8900          0.8986       0.9750   0.9823             0.9724       0.0644             0.9073              0.9550
+NeuralTextures 400     200     200    0.8850             0.8850    0.8850       0.8900          0.8889       0.8800   0.9561             0.9543       0.1065             0.8549              0.9150
+
+Saved: /home/student1/sid/experiments/source_disjoint_v1/detailed_evaluation/pairwise_method_metrics.csv
+Bootstrap unit: source_group; repetitions: 2000

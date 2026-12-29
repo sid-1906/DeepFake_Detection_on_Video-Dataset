@@ -1,0 +1,25 @@
+model,method,videos,errors,accuracy,real_videos,false_positives,fake_videos,false_negatives
+Full multimodal,Deepfakes,199,1,0.9949748743718593,0,0,199,1
+Full multimodal,Face2Face,200,5,0.975,0,0,200,5
+Full multimodal,FaceShifter,199,5,0.9748743718592965,0,0,199,5
+Full multimodal,FaceSwap,200,5,0.975,0,0,200,5
+Full multimodal,NeuralTextures,200,24,0.88,0,0,200,24
+Full multimodal,original,200,22,0.89,200,22,0,0
+RGB,Deepfakes,199,0,1.0,0,0,199,0
+RGB,Face2Face,200,8,0.96,0,0,200,8
+RGB,FaceShifter,199,2,0.9899497487437185,0,0,199,2
+RGB,FaceSwap,200,11,0.945,0,0,200,11
+RGB,NeuralTextures,200,16,0.92,0,0,200,16
+RGB,original,200,22,0.89,200,22,0,0
+RGB+frequency,Deepfakes,199,0,1.0,0,0,199,0
+RGB+frequency,Face2Face,200,7,0.965,0,0,200,7
+RGB+frequency,FaceShifter,199,3,0.9849246231155779,0,0,199,3
+RGB+frequency,FaceSwap,200,8,0.96,0,0,200,8
+RGB+frequency,NeuralTextures,200,19,0.905,0,0,200,19
+RGB+frequency,original,200,27,0.865,200,27,0,0
+RGB+motion,Deepfakes,199,0,1.0,0,0,199,0
+RGB+motion,Face2Face,200,7,0.965,0,0,200,7
+RGB+motion,FaceShifter,199,1,0.9949748743718593,0,0,199,1
+RGB+motion,FaceSwap,200,7,0.965,0,0,200,7
+RGB+motion,NeuralTextures,200,15,0.925,0,0,200,15
+RGB+motion,original,200,25,0.875,200,25,0,0

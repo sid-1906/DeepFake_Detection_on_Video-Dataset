@@ -1,0 +1,110 @@
+{
+  "checkpoint": "/home/student1/sid/experiments/source_disjoint_v1/checkpoints/multimodal_best.pt",
+  "checkpoint_epoch": 14,
+  "manifest": "/home/student1/sid/experiments/source_disjoint_v1/manifests/face_samples_test.json",
+  "device": "cpu",
+  "test_videos": 1198,
+  "label_convention": {
+    "0": "REAL",
+    "1": "FAKE"
+  },
+  "intervention": "At inference, one complete modality tensor is replaced with zeros; model weights and all other inputs are unchanged.",
+  "metrics": {
+    "full": {
+      "n": 1198,
+      "accuracy": 0.9482470784641068,
+      "balanced_accuracy": 0.9249599198396794,
+      "macro_f1": 0.9101649242142031,
+      "real_precision": 0.8165137614678899,
+      "real_recall": 0.89,
+      "fake_precision": 0.9775510204081632,
+      "fake_recall": 0.9599198396793587,
+      "true_negative": 178,
+      "false_positive": 22,
+      "false_negative": 40,
+      "true_positive": 958,
+      "mean_fake_probability": 0.8179879384028853,
+      "brier_score": 0.04894258380471192,
+      "auroc": 0.9803206412825651,
+      "average_precision_fake": 0.994332186016763
+    },
+    "rgb_suppressed": {
+      "n": 1198,
+      "accuracy": 0.8330550918196995,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.4544626593806922,
+      "real_precision": 0.0,
+      "real_recall": 0.0,
+      "fake_precision": 0.8330550918196995,
+      "fake_recall": 1.0,
+      "true_negative": 0,
+      "false_positive": 200,
+      "false_negative": 0,
+      "true_positive": 998,
+      "mean_fake_probability": 0.9877826578430023,
+      "brier_score": 0.1630455284533619,
+      "auroc": 0.5685270541082165,
+      "average_precision_fake": 0.8597230054861813
+    },
+    "frequency_suppressed": {
+      "n": 1198,
+      "accuracy": 0.9524207011686143,
+      "balanced_accuracy": 0.9254659318637275,
+      "macro_f1": 0.916299251686922,
+      "real_precision": 0.8388625592417062,
+      "real_recall": 0.885,
+      "fake_precision": 0.9766970618034447,
+      "fake_recall": 0.9659318637274549,
+      "true_negative": 177,
+      "false_positive": 23,
+      "false_negative": 34,
+      "true_positive": 964,
+      "mean_fake_probability": 0.8240607613683558,
+      "brier_score": 0.047039539321259,
+      "auroc": 0.9806387775551102,
+      "average_precision_fake": 0.9949618144025106
+    },
+    "motion_suppressed": {
+      "n": 1198,
+      "accuracy": 0.9499165275459098,
+      "balanced_accuracy": 0.9179659318637274,
+      "macro_f1": 0.9113800449757368,
+      "real_precision": 0.8365384615384616,
+      "real_recall": 0.87,
+      "fake_precision": 0.9737373737373738,
+      "fake_recall": 0.9659318637274549,
+      "true_negative": 174,
+      "false_positive": 26,
+      "false_negative": 34,
+      "true_positive": 964,
+      "mean_fake_probability": 0.8256246094007021,
+      "brier_score": 0.04861436322119,
+      "auroc": 0.9813251503006012,
+      "average_precision_fake": 0.9957760323672077
+    }
+  },
+  "transitions_vs_full": {
+    "rgb_suppressed": {
+      "videos_with_prediction_changed": 218,
+      "probability_delta_mean": 0.169794719440117,
+      "probability_delta_mean_absolute": 0.18756186479917542,
+      "full_correct_to_occluded_incorrect": 178,
+      "full_incorrect_to_occluded_correct": 40
+    },
+    "frequency_suppressed": {
+      "videos_with_prediction_changed": 7,
+      "probability_delta_mean": 0.0060728229654704894,
+      "probability_delta_mean_absolute": 0.006149268425324347,
+      "full_correct_to_occluded_incorrect": 1,
+      "full_incorrect_to_occluded_correct": 6
+    },
+    "motion_suppressed": {
+      "videos_with_prediction_changed": 10,
+      "probability_delta_mean": 0.007636670997816811,
+      "probability_delta_mean_absolute": 0.007652969560918254,
+      "full_correct_to_occluded_incorrect": 4,
+      "full_incorrect_to_occluded_correct": 6
+    }
+  },
+  "caution": "Zero-input modality suppression is an inference-time sensitivity intervention. It may create out-of-distribution inputs and does not establish causal or independent contribution of a modality."
+}

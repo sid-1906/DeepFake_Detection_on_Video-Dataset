@@ -1,0 +1,16 @@
+{
+  "category": "false_negative",
+  "video_path": "data/dataset/raw/extracted/FaceForensics++_C23/NeuralTextures/897_969.mp4",
+  "method": "NeuralTextures",
+  "source_group": "COMP_897",
+  "true_label": 1,
+  "predicted_label": 0,
+  "real_probability": 0.7033810615539551,
+  "fake_probability": 0.2966189682483673,
+  "real_logit": 0.07628904283046722,
+  "fake_logit": -0.7871614098548889,
+  "explained_class": 0,
+  "frames_explained": 8,
+  "heatmap_method": "Video-level Grad-CAM on ConvNeXt-Tiny final feature block",
+  "target_layer": "rgb_encoder.backbone.features.7"
+}

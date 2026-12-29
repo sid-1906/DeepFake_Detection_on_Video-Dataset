@@ -1,0 +1,16 @@
+{
+  "category": "correct_fake",
+  "video_path": "data/dataset/raw/extracted/FaceForensics++_C23/Face2Face/168_222.mp4",
+  "method": "Face2Face",
+  "source_group": "COMP_168",
+  "true_label": 1,
+  "predicted_label": 1,
+  "real_probability": 0.00017545692389830947,
+  "fake_probability": 0.999824583530426,
+  "real_logit": -5.058379650115967,
+  "fake_logit": 3.589561700820923,
+  "explained_class": 1,
+  "frames_explained": 8,
+  "heatmap_method": "Video-level Grad-CAM on frequency encoder block3",
+  "target_layer": "frequency_encoder.block3"
+}

@@ -1,0 +1,65 @@
+/home/student1/sid/.venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/home/student1/sid/.venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/home/student1/sid/.venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/home/student1/sid/.venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/home/student1/sid/.venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/home/student1/sid/.venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+Device: cuda
+GPU: NVIDIA RTX PRO 5000 Blackwell
+Evaluated batches: 50
+Evaluated batches: 100
+Evaluated batches: 150
+Evaluated batches: 200
+Evaluated batches: 250
+Evaluated batches: 300
+
+OVERALL TEST METRICS
+n: 1198
+accuracy: 0.9482470784641068
+balanced_accuracy: 0.9249599198396794
+macro_f1: 0.9101649242142031
+real_precision: 0.8165137614678899
+real_recall: 0.89
+real_f1: 0.8516746411483254
+fake_precision: 0.9775510204081632
+fake_recall: 0.9599198396793587
+fake_f1: 0.9686552072800809
+roc_auc: 0.980313126252505
+average_precision_fake_positive: 0.9943272152917624
+brier_score: 0.04894643165750883
+accuracy_ci95_low: 0.9348914858096828
+accuracy_ci95_high: 0.9599332220367279
+balanced_accuracy_ci95_low: 0.901567509259942
+balanced_accuracy_ci95_high: 0.9473152252650165
+macro_f1_ci95_low: 0.8877657473879746
+macro_f1_ci95_high: 0.9301550495961377
+roc_auc_ci95_low: 0.9671960351706065
+roc_auc_ci95_high: 0.9893411039663907
+brier_score_ci95_low: 0.037874411200539755
+brier_score_ci95_high: 0.06157692120079093
+checkpoint_epoch: 14
+checkpoint_validation_macro_f1: 0.9395606897154241
+test_manifest_records: 1200
+test_usable_records: 1198
+skipped_by_loader: 2
+confusion_matrix_labels_real_fake: [[178, 22], [40, 958]]
+
+PER-METHOD METRICS
+  n  accuracy  balanced_accuracy  macro_f1  real_precision  real_recall  real_f1  fake_precision  fake_recall  fake_f1  roc_auc  average_precision_fake_positive  brier_score         method
+199  0.994975           0.994975  0.498741             0.0         0.00 0.000000             1.0     0.994975 0.997481      NaN                              NaN     0.005019      Deepfakes
+200  0.975000           0.975000  0.493671             0.0         0.00 0.000000             1.0     0.975000 0.987342      NaN                              NaN     0.024828      Face2Face
+199  0.974874           0.974874  0.493639             0.0         0.00 0.000000             1.0     0.974874 0.987277      NaN                              NaN     0.024951    FaceShifter
+200  0.975000           0.975000  0.493671             0.0         0.00 0.000000             1.0     0.975000 0.987342      NaN                              NaN     0.025586       FaceSwap
+200  0.880000           0.880000  0.468085             0.0         0.00 0.000000             1.0     0.880000 0.936170      NaN                              NaN     0.109651 NeuralTextures
+200  0.890000           0.890000  0.470899             1.0         0.89 0.941799             0.0     0.000000 0.000000      NaN                              NaN     0.103304       original
+
+Saved:
+/home/student1/sid/experiments/source_disjoint_v1/detailed_evaluation/test_predictions.csv
+/home/student1/sid/experiments/source_disjoint_v1/detailed_evaluation/overall_metrics.json
+/home/student1/sid/experiments/source_disjoint_v1/detailed_evaluation/per_method_metrics.csv

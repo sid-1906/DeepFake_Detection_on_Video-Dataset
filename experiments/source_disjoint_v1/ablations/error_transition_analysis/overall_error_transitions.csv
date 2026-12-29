@@ -1,0 +1,4 @@
+comparison,both_correct,RGB_fixes_lost,errors_fixed,both_wrong,net_correct_change
+RGB+frequency vs RGB,1117,22,17,42,-5
+RGB+motion vs RGB,1122,17,21,38,4
+Full multimodal vs RGB,1119,20,17,42,-3
